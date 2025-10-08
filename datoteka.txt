@@ -1,5 +1,9 @@
 TEST konflikta pri predemtu NRO
 
+<<<<<<< HEAD
 test 1
 
 test 5
+=======
+test 3
+>>>>>>> 1c917496a19e83ed30adea35cdbefdf3dfb99eb7
